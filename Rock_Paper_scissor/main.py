@@ -2,12 +2,12 @@ import random
 
 computer=random.randint(r,p,s)
 user=input("Rock,Paper,Scissor ?(r/p/s)")
-if user =='r' and user==computer:
-  
-
-elif user =='p':
-
-elif user=='s':
-  
+print("You choose",user)
+print("computer choose",computer)
+if user ==:
+  print("You sucessfully done")
+else:
+  print("you loose")
+  print("continue")
 else:
   print("Invalid choice")
