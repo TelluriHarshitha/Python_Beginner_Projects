@@ -1,5 +1,4 @@
 import random
-
 computer=random.randint(r,p,s)
 user=input("Rock,Paper,Scissor ?(r/p/s)")
 print("You choose",user)
